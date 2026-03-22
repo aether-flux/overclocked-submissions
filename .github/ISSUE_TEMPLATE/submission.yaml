@@ -1,5 +1,5 @@
-name: Hackathon Submission
-description: Add a hackathon submission
+name: Overclocked Submission
+description: Add a submission
 title: "[Project]: "
 labels: ["submission", "needreview"]
 body:
@@ -12,7 +12,7 @@ body:
     attributes:
       label: Name
       description: Enter your full name
-      placeholder: Aditya Oberai
+      placeholder: John Doe
     validations:
       required: true
   - type: input
@@ -61,10 +61,12 @@ body:
       label: Hackathon Track
       description: What hackathon track are you opting in?
       options:
-        - Track 1
-        - Track 2
-        - Track 3
-        - Track 4
+        - EdTech and Campus Life
+        - Entertainment and Media
+        - Health and Wellness
+        - Green and Sustainable Living
+        - Social Impact and Community
+        - Open Innovation
     validations:
       required: true
   - type: input
@@ -72,17 +74,17 @@ body:
     attributes:
       label: Project Repo
       description: Share a public repo link of your project
-      placeholder: https://github.com/code-capture/CodeCapture-Xamarin
+      placeholder: https://github.com/username/project-name
     validations:
       required: true
   - type: input
     id: demo-link
     attributes:
-      label: Demo Video/Photos
+      label: Demo Video (YouTube / Google Drive link)
       description: Share a publicly visible demo video/photos link of your project
-      placeholder: https://www.youtube.com/watch?v=9IBaX1avYWc
+      placeholder: https://www.youtube.com/watch?v=9IBaY1avXWc
     validations:
-      required: false
+      required: true
   - type: textarea
     id: anything-else
     attributes:
